@@ -11,5 +11,10 @@ public class Main {
             stack.push(sc.nextInt());
         }
         stack.display();
+        stack.peek();
+        while (!stack.isEmpty()){
+            stack.pop();
+        }
+        stack.peek();
     }
 }

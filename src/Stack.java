@@ -6,7 +6,21 @@ public class Stack {
         top=newNode;
         System.out.println(data+" Pushed to stack");
     }
-
+    public void peek() {
+        if (top==null) {
+            System.out.println("Stack is empty.");
+        } else{
+            System.out.println("Top element is: "+top.data);
+        }
+    }
+    public void pop() {
+        if (top==null){
+            System.out.println("Stack is empty, cannot pop any element.");
+        } else {
+            System.out.println(top.data+" popped from stack");
+            top=top.next;
+        }
+    }
     public void display() {
         Node temp=top;
         System.out.print("Stack: ");
